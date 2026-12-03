@@ -1,0 +1,37 @@
+# Mudanças
+
+## 0.4.0 (3 de dezembro de 2026)
+
+- O estudo de um perfil novo e o acompanhamento ficaram em ferramentas separadas: `veeras_estudar_perfil` só pede o estudo, com `arroba`, e o andamento é lido em `veeras_andamento`, com `job_id`.
+- As skills passam a carregar o processo que antes vinha nos textos das ferramentas: quanto esperar por um pedido, quando perguntar antes de gastar o plano e o que fazer quando um pedido falha.
+- Cada pedido novo ao agente leva uma chave nova; a mesma chave só reenvia um pedido que ficou sem confirmação.
+- Todas as ferramentas do conector têm título e dizem se só leem ou se têm efeito.
+
+## 0.3.0 (2 de dezembro de 2026)
+
+- Skill nova `encontrar-parceiros`, no lugar de `levar-briefing`: o processo de buscar, triar de cinco em cinco, descartar pelo que exclui, validar pelas cinco perguntas conferindo nos posts o que decide, comparar e apresentar a seleção com prova.
+- Acompanha a leitura de perfis por recorte, com perfis lado a lado, e a ferramenta nova que mostra o que o perfil publicou.
+- As respostas das ferramentas trazem próximos passos, o que resta do teto do dia e erros que dizem como corrigir.
+- Teto do dia: cada perfil lido pesa 1, cada consulta de material pesa 1.
+
+## 0.2.2 (1º de dezembro de 2026)
+
+- A ficha de perfil vem em linhas compactas e cabe na resposta: valores, respostas e as perguntas em palavras chegam ao assistente.
+- A busca devolve só as linhas que cabem numa resposta e avisa como pedir a página seguinte.
+- A skill de briefing explica a nova forma da ficha.
+
+## 0.2.1 (1º de dezembro de 2026)
+
+- A busca traz o nome de exibição de cada perfil (`nome_de_terceiro`).
+- A skill de briefing ensina a ler uma ficha com corte e a comparar de dois a cinco perfis na mesma leitura.
+- Textos alinhados com o que o conector devolve hoje.
+
+## 0.2.0 (1º de dezembro de 2026)
+
+- Conector apontando para `https://veeras.app/mcp`.
+- Cinco skills: acompanhar parcerias, levar um briefing, abordar com aprovação, o que o agente faz e oportunidades.
+- A skill de briefing cobre a leitura de perfis, o dicionário da busca e o estudo de perfil novo.
+
+## 0.1.0
+
+- Primeira versão, com três skills, sem endereço de conector.

@@ -1,0 +1,20 @@
+{
+  "name": "veeras",
+  "displayName": "Veeras",
+  "version": "0.4.0",
+  "description": "Use a sua conta da Veeras pelo Claude: acompanhe as parcerias, veja e publique oportunidades, encontre e valide parceiros com prova, peça ao seu agente da Veeras o resto do trabalho e aborde creators e marcas com a sua aprovação.",
+  "author": {
+    "name": "Veeras",
+    "url": "https://veeras.app"
+  },
+  "homepage": "https://veeras.app",
+  "repository": "https://github.com/veeras-app/veeras-skills",
+  "license": "MIT",
+  "keywords": [
+    "veeras",
+    "creators",
+    "marcas",
+    "parcerias",
+    "influencer-marketing"
+  ]
+}

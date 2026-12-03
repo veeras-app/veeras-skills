@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "veeras": {
+      "type": "http",
+      "url": "https://veeras.app/mcp"
+    }
+  }
+}
