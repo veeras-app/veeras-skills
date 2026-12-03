@@ -8,6 +8,7 @@
     "url": "https://veeras.app"
   },
   "homepage": "https://veeras.app",
+  "privacyPolicyUrl": "https://veeras.app/privacidade",
   "repository": "https://github.com/veeras-app/veeras-skills",
   "license": "MIT",
   "keywords": [
