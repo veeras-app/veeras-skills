@@ -8,7 +8,7 @@
 - **Fechar o tema na categoria do produto.** Quem fala de outro assunto pode falar com o público dela.
 - **Ler o total como resultado.** O total é o universo da busca, não quantos servem.
 - **Repetir a busca para ver outros nomes.** Mude o critério ou use `excluir` com quem já foi visto; `depois_de` só continua a mesma busca.
-- **Encher a quantidade.** Pouca base dá seleção parcial honesta, nunca lista inflada. Quantidade pedida não é número de candidatos para ela filtrar.
+- **Encher a quantidade.** Pouca base dá seleção parcial honesta, nunca lista inflada. Quantidade pedida não é número de nomes para ela filtrar.
 
 ## Na leitura
 
@@ -18,12 +18,14 @@
 - **Ausência de sinal como segurança.** Diga quanto foi lido.
 - **Uma razão que serve para qualquer nome.** Não é razão.
 - **Resposta parcial como inteira.** O que não coube vem em `continuar`, com a chamada que traz o resto; siga-a ou diga a ela o que faltou.
-- **Ler tudo de todos.** Triagem com o resumo, exclusão com as chaves, recorte e material só nos finalistas e só no que decide.
+- **Ler tudo de todos.** Triagem com o resumo, restrições com as chaves, recorte e material só em quem segue e só no que pesa no pedido.
 - **Seguir os `proximos_passos` em fila.** São chamadas prontas, não roteiro.
 
 ## Na entrega
 
-- **Misturar opinião e fato.** O veredito é seu; o fato tem data e link.
+- **Misturar opinião e fato.** A organização é sua; o fato tem data e link.
+- **Dar nota ou ordenar pessoas por mérito.** A tabela mostra o que a evidência sustenta do pedido dela, nunca o valor de alguém.
+- **Tirar um nome por conta própria.** Quem a prova põe fora do pedido fica a confirmar até ela responder.
 - **Esconder a contraprova.** Ela entra com o mesmo peso que o sinal a favor.
 - **Parafrasear a legenda que decide.** Cite palavra por palavra, entre aspas, com link e data.
 - **Chamar alguém de barato ou disponível.** Preço, interesse e disponibilidade só a conversa com o nome responde.

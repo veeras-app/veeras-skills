@@ -126,8 +126,8 @@ O tempo é do turno do agente: segundos a poucos minutos, salvo onde a entrada d
 ### Olhar um perfil a fundo
 
 - **Quando:** "o que você acha da @fulana para a campanha?", "compara essas três".
-- **Peça:** "Olhe [arroba, até cinco] para [objetivo] e me diga se combinam, com o motivo e o risco. Não aborde ninguém."
-- **Direto, sem o agente:** para validar, leia você mesmo com `veeras_ler_perfis` (1 a 5 perfis) e `veeras_material_do_perfil` (um perfil por vez), sem usar o limite do plano (skill `encontrar-parceiros`). Peça ao agente quando ela quer o julgamento dele com a memória da conta: o que ela já recusou, quem já foi abordado, a campanha.
+- **Peça:** "Olhe [arroba, até cinco] para [objetivo] e me diga o que o material público de cada um mostra diante do que eu pedi, com a prova, a data e o que falta. Quem fica eu decido. Não aborde ninguém."
+- **Direto, sem o agente:** para validar, leia você mesmo com `veeras_ler_perfis` (1 a 5 perfis) e `veeras_material_do_perfil` (um perfil por vez), sem usar o limite do plano (skill `encontrar-parceiros`). Peça ao agente quando ela quer a leitura dele com a memória da conta: o que ela já recusou, quem já foi abordado, a campanha.
 - **Volta:** a leitura do agente, com o que é fato, o que é indício e o que falta. Se o material do perfil estiver velho, ele diz a idade e oferece atualizar.
 - **Custo:** atualizar o material de um perfil pesa mais; o agente só atualiza com o sim dela. O resultado chega depois, sem prazo: ela fica sabendo no WhatsApp ou no site.
 - **Condição:** com plano.

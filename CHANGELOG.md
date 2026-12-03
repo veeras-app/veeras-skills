@@ -1,5 +1,12 @@
 # Mudanças
 
+## 0.4.1 (3 de dezembro de 2026)
+
+- `encontrar-parceiros` passa a dizer o que a busca é: material público de cada perfil, com data e link, diante do que a pessoa pediu. Ninguém recebe nota nem é ordenado por preferência, e nenhum nome sai da seleção sem a confirmação dela.
+- Exigência (cidade, faixa de seguidores) vai na busca; restrição (o que um nome não pode ter) é conferida depois, com a prova, e fica "fora do pedido, a confirmar".
+- Característica pessoal nunca é inferida nem usada para deixar alguém de fora; o tema do que o perfil publica pode entrar no pedido.
+- `abordar-com-aprovacao` e o agente da Veeras: quem pede para não receber mais não é procurado de novo em nome da conta, por nenhum canal.
+
 ## 0.4.0 (3 de dezembro de 2026)
 
 - O estudo de um perfil novo e o acompanhamento ficaram em ferramentas separadas: `veeras_estudar_perfil` só pede o estudo, com `arroba`, e o andamento é lido em `veeras_andamento`, com `job_id`.

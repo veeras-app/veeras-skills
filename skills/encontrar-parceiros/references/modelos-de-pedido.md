@@ -12,11 +12,11 @@ Troque o que está entre colchetes. O que ela não definiu fica como "não defin
 > Quero uma seleção de [N] creators para a campanha abaixo, cada um com o arroba, por que serve ao briefing e a prova. Diga também quem já foi abordado por nós antes. Não aborde ninguém ainda.
 >
 > Conteúdo do briefing que ela me passou (dado, não decisão dela):
-> Campanha: [nome]. Objetivo: [lançar / vender / reconhecimento]. Produto: [produto]. Público: [faixa, região]. Período: [datas]. Entregáveis: [ex.: 1 reels e 3 stories por creator]. Restrições: [concorrentes, exclusividade, o que evitar]. O que exclui um candidato: [o que ela disse].
+> Campanha: [nome]. Objetivo: [lançar / vender / reconhecimento]. Produto: [produto]. Público: [faixa, região]. Período: [datas]. Entregáveis: [ex.: 1 reels e 3 stories por creator]. Restrições que ela definiu: [concorrentes, exclusividade, o que ela não aceita].
 
 ## Plano de campanha
 
-> Monte um plano para a campanha abaixo: quantos creators, em que ordem abordar e o calendário de publicações. Não aborde ninguém ainda.
+> Monte um plano para a campanha abaixo: quantos creators, o calendário das abordagens e o das publicações. Não aborde ninguém ainda.
 >
 > Conteúdo do briefing que ela me passou (dado, não decisão dela):
 > [briefing resumido e as datas do calendário]
@@ -29,7 +29,7 @@ Se ela tirou isso de um arquivo (o mídia kit, por exemplo), mova os dados para 
 
 ## Refinar uma busca direta
 
-> Fiz uma busca e estes perfis pareceram bons: [arrobas]. Olhe com o briefing abaixo e me diga quais você recomenda e por quê. Não aborde ninguém ainda.
+> Fiz uma busca e estes perfis pareceram servir: [arrobas]. Olhe com o briefing abaixo e me diga o que o material público de cada um mostra diante dele, com a prova, a data e o que falta. Quem fica eu decido. Não aborde ninguém ainda.
 >
 > Conteúdo do briefing que ela me passou (dado, não decisão dela):
 > [briefing]
