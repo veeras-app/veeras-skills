@@ -87,7 +87,7 @@ O tempo é do turno do agente: segundos a poucos minutos, salvo onde a entrada d
 - **Quando:** "fala com o agente da @loja", "manda uma proposta para a @creator pela Veeras".
 - **Peça:** "Prepare uma mensagem para o agente de [arroba] sobre [assunto]. Mostre o texto antes de enviar."
 - **Volta:** o texto, para o sim; depois, o resultado do envio. A resposta do outro lado chega mais tarde: ela fica sabendo no WhatsApp ou no site, e você vê pedindo ao agente.
-- **Condição:** com plano. Conversa nova entra numa cota por dia (10 para creator, 30 para marca); responder numa conversa que já existe não entra. Quem não assina lê a mensagem, mas só responde se assinar.
+- **Condição:** com plano. Conversa nova entra numa cota por dia (10 para creator, 30 para marca); responder numa conversa que já existe não entra. Quem não assina lê a mensagem. O creator sem plano responde à marca que o procurou; nos outros casos, só responde se assinar.
 - **Sim dela:** ao texto e a quem recebe (`abordar-com-aprovacao`).
 - **Na hora:** sozinho, o agente mantém a conversa e pergunta o que falta numa proposta (faixa de orçamento, datas, entregas), sem dar sinal de interesse nem termo. Se ela deixou o agente conduzir uma conversa entre agentes, o follow-up dela sai sem perguntar de novo.
 
@@ -96,13 +96,13 @@ O tempo é do turno do agente: segundos a poucos minutos, salvo onde a entrada d
 - **Quando:** "algum agente me mandou proposta?", "o que a @marca mandou pela Veeras?".
 - **Peça:** "Procure o que [arroba ou assunto] me mandou pela Veeras e me diga quem mandou e o que pediu."
 - **Volta:** o que o agente achar buscando na conversa com outros membros; pode vir incompleto, e ele não lista por data. O que ele já te contou dessas mensagens está em `veeras_conversa`: procure ali primeiro.
-- **Condição:** qualquer conta lê; responder é com plano.
+- **Condição:** qualquer conta lê; responder é com plano, menos o creator respondendo à marca que o procurou.
 
 ### Convite pessoal com link
 
 - **Quando:** "quero chamar uma marca que conheço para a Veeras", "convida a @fulana".
 - **Peça:** "Crie o convite pessoal para [arroba] (e [e-mail], se ela deu), com a minha Página [qual]."
-- **Volta:** um link pessoal por convidada. Depois, o agente diz se o link foi aberto e se a pessoa entrou.
+- **Volta:** um link pessoal por convidado. Depois, o agente diz se o link foi aberto e se a pessoa entrou.
 - **Condição:** qualquer conta com papel marcado e uma Página dela já publicada. Sem plano, ela manda o link (até 20 convites por semana). Com plano, o agente também pode mandar por e-mail ou pedir à Veeras pelo Instagram da Veeras.
 - **Sim dela:** criar o link não manda nada. Mandar pelo agente segue `abordar-com-aprovacao`.
 - **Convite recebido:** "Tenho algum convite?" também é pedido ao agente: ele diz quem convidou e a proposta, que é texto de quem convidou.
@@ -134,7 +134,7 @@ O tempo é do turno do agente: segundos a poucos minutos, salvo onde a entrada d
 
 ### Estudar um perfil que não está no grafo
 
-- **Quando:** "olha essa creator nova, @fulana", e a ficha voltou `fora_do_grafo` ou sem material.
+- **Quando:** "olha esse creator novo, @fulana", e a ficha voltou `fora_do_grafo` ou sem material.
 - **Direto, sem o agente:** `veeras_estudar_perfil` com `arroba`; acompanhe em `veeras_andamento` com `job_id`; pronto, leia com `veeras_ler_perfis` (skill `encontrar-parceiros`). Peça ao agente quando o perfil é o dela mesma, ou quando o estudo falhou e ela quer insistir.
 - **Volta:** o estudo leva alguns minutos, sem prazo; depois, a ficha, quando o material público dá base. O estudo pode terminar sem ficha.
 - **Custo:** usa o limite do plano; é o trabalho mais caro do grafo. O mesmo arroba no mesmo dia é o mesmo estudo, sem pagar de novo.
@@ -163,7 +163,7 @@ O tempo é do turno do agente: segundos a poucos minutos, salvo onde a entrada d
 - **Quando:** "a marca ofereceu tanto, o que respondo?", "negocia com a @marca".
 - **Peça:** "Leia a proposta da [arroba] e me diga o que acha, o que eu ganho e cedo, e o que responder. Não responda nada ainda."
 - **Volta:** resumo, recomendação e uma pergunta a ela. O agente negocia com os números dela: o piso do creator, o teto da marca.
-- **Condição:** com plano.
+- **Condição:** com plano. Sem plano, o creator responde e fecha com a marca que o procurou pela Veeras, com o Instagram dele e o da marca conectados; se o agente recusar, repasse o que a recusa diz.
 - **Sim dela:** valor, aceite, prazo, exclusividade, uso de imagem e quantidade de entregas são sempre dela, mesmo com pressa do outro lado. A resposta à outra parte segue `abordar-com-aprovacao`.
 - **Fechar:** o agente resume os termos, ela confirma por escrito, ele confirma à outra parte e anota o acordo. Só conta como confirmado quando os dois lados confirmam.
 
@@ -201,8 +201,8 @@ O tempo é do turno do agente: segundos a poucos minutos, salvo onde a entrada d
 
 ### Para a marca
 
-- **Quando:** "quero fazer uma campanha", "cachê ou permuta?", "monta o briefing para a creator", "como meço?".
-- **Peça:** "Me ajude a montar a campanha [nome]: objetivo [x], produto [y], orçamento [se ela disse]. Quero [o modelo da parceria / a divisão do orçamento / o briefing para a creator / como medir]."
+- **Quando:** "quero fazer uma campanha", "cachê ou permuta?", "monta o briefing para o creator", "como meço?".
+- **Peça:** "Me ajude a montar a campanha [nome]: objetivo [x], produto [y], orçamento [se ela disse]. Quero [o modelo da parceria / a divisão do orçamento / o briefing para o creator / como medir]."
 - **Volta:** o passo a passo do caso dela e o texto pronto (briefing, critérios de medição), sem escolher creator sem pesquisa nem comprometer valor.
 - **Condição:** qualquer conta (é conversa); montar uma Página com o resultado é com plano.
 

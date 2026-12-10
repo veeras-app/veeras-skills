@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "O conector da Veeras e as skills que ensinam o assistente a usar a conta: parcerias, busca de creators e marcas, pedidos ao agente e abordagem com aprovação.",
-    "version": "0.4.1"
+    "version": "0.4.2"
   },
   "plugins": [
     {

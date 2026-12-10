@@ -9,12 +9,12 @@ Paginação: `abertas` vem 10 por vez e `minhas` vem inteira; `inscricoes`, `ins
 | Campo | Como dizer |
 |---|---|
 | `oportunidade` | Um nome curto com quem publicou ("oportunidade de @x"), não o título; o título está na Página. O id fica com você. |
-| `de` | Quem chama: uma marca ou uma creator. |
-| `arroba` | O arroba de quem publicou. Pode vir vazio: diga "uma marca" ou "uma creator". |
+| `de` | Quem chama: uma marca ou um creator. |
+| `arroba` | O arroba de quem publicou. Pode vir vazio: diga "uma marca" ou "um creator". |
 | `pagina` | O link da Página da oportunidade, para ela abrir. |
 | `publicada_em` | Desde quando está aberta. |
 | `prazo_inscricao` | Até quando aceita inscrição. Vazio: sem prazo. |
-| `vagas` | Quantas escolhidas ainda cabem. Vazio: sem limite. Zero: cheia. |
+| `vagas` | Quantos escolhidos ainda cabem. Vazio: sem limite. Zero: cheia. |
 | `minha_inscricao` | Se ela já se inscreveu ali: ativa, escolhida ou retirada (desistiu e pode voltar). Vazio: ainda não. |
 
 ## `minhas`: as que ela publicou
@@ -27,7 +27,7 @@ Paginação: `abertas` vem 10 por vez e `minhas` vem inteira; `inscricoes`, `ins
 | `aceita_inscricoes` | Se está recebendo inscrições agora. |
 | `motivo_sem_inscricao` | Por que não está recebendo: ainda não publicada, encerrada, prazo vencido, vagas cheias ou o Instagram dela desconectado. Diga em palavras. |
 | `inscricoes_ativas` | Quantas inscrições estão de pé. |
-| `escolhidas` e `maximo_escolhidas` | Quantas ela já escolheu e o máximo (vazio: sem máximo). |
+| `escolhidas` e `maximo_escolhidas` | Quantos ela já escolheu e o máximo (vazio: sem máximo). |
 | `prazo_inscricao`, `publicada_em`, `encerrada_em` | As datas. |
 
 Vêm até 20, inclusive rascunhos, as não encerradas primeiro. Com 20, a resposta traz uma `nota`: encerradas mais antigas podem ficar de fora.
@@ -43,7 +43,7 @@ Vêm até 20, inclusive rascunhos, as não encerradas primeiro. Com 20, a respos
 
 ## `inscritas`: quem se inscreveu numa oportunidade dela
 
-Vem `total` e `assinantes` (quantas assinam a Veeras), assinantes primeiro. Contam só as inscrições ativas e escolhidas.
+Vem `total` e `assinantes` (quantos assinam a Veeras), assinantes primeiro. Contam só as inscrições ativas e escolhidas.
 
 - **Com plano** (`revelado: true`): cada linha tem a `inscricao` com o arroba como nome, o `estado` e se é `assinante`. Um nome "perfil com a conexão pausada" é alguém que desconectou ou trocou o Instagram.
 - **Sem plano** (`revelado: false`): cada linha é um cartão anônimo, com uma `nota` dizendo isso. O cartão traz o `estado`, se é `assinante`, o tema, a região ampla, a faixa de seguidores e o desempenho relativo, quando há. O tema vem como uma chave curta: diga em palavras ("moda", "beleza"). A região é o estado, a região do país ou "exterior"; perfil grande vem sem região, de propósito. O desempenho relativo é de 1 a 4: o quarto do alcance entre membros com medida, 4 o de cima. A `ref` e a `versao` servem só ao agente; nunca as mostre como se fossem um nome.

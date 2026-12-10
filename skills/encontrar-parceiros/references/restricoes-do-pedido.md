@@ -2,7 +2,7 @@
 
 Uma restrição é o que ela definiu que um nome não pode ter, por mais que o resto sirva ("nada de bebida alcoólica", "não quero quem divulga a concorrente"). Exigência é outra coisa: o que um nome precisa ter ("só quem mora em BH", uma faixa de seguidores); ela vai na busca, com `modo` `exige`, como o pedido dela aplicado, e quem a busca não devolve nunca esteve na seleção; a entrega diz quais filtros foram aplicados. Você pode sugerir uma restrição que o pedido parece pedir, mas ela só vale depois que ela confirmar. Teste as restrições na triagem, no lote inteiro, antes de gastar leitura com quem o material já põe fora do pedido.
 
-Restrição é sobre o conteúdo publicado, nunca sobre quem a pessoa é: característica pessoal, declarada ou não, não tira ninguém (`SKILL.md`, Limites).
+Restrição é sobre o conteúdo publicado, nunca sobre quem a pessoa é: característica pessoal, declarada ou não, não tira ninguém (seção Limites desta skill).
 
 ## Como testar
 

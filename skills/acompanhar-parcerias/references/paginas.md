@@ -4,11 +4,11 @@
 
 ## A lista
 
-Sem `pagina`, vem a lista: o `pagina.id` e o nome de cada Página, o endereço e se é pública ou privada. Para continuar, mande o `proximo` como `cursor`. `tamanho` vai de 1 a 30.
+Sem `pagina`, vem a lista: de cada Página, o `id` (dentro de `pagina`), o nome, o endereço e se é pública ou privada. Para continuar, mande o `proximo` como `cursor`. `tamanho` vai de 1 a 30.
 
 ## O conteúdo de uma Página
 
-Com `pagina`, o `pagina.id` da lista ou o endereço dela neste site, vem uma Página:
+Com `pagina`, o `id` que veio na lista ou o endereço dela neste site, vem uma Página:
 
 | Campo | O que é |
 |---|---|

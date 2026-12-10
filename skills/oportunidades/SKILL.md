@@ -1,11 +1,11 @@
 ---
 name: oportunidades
-description: Use quando a pessoa quiser ver ou mexer em oportunidades na Veeras, os anúncios em que uma marca chama creators ou uma creator chama marcas. Ela diz coisas como "tem alguma oportunidade aberta pra mim?", "tem alguma vaga de publi pra mim?", "alguém me convidou pra alguma coisa?", "quais marcas estão chamando creators?", "quero chamar creators pra minha coleção", "quem se inscreveu na minha oportunidade?", "em quais eu me inscrevi?", "me inscreve na da @marca", "publica uma oportunidade chamando creators de moda", "muda o prazo", "encerra a oportunidade". Ensina a ler com veeras_oportunidades, sem usar o limite do plano, as abertas que chamam o papel dela, as que ela publicou, as inscrições dela, quem se inscreveu e quem foi convidado, com o anonimato da conta sem plano. Ensina também a pedir ao agente da Veeras para se inscrever, publicar, escolher, mudar ou encerrar. Para convidar pessoas, siga também abordar-com-aprovacao; para outros pedidos ao agente, o-que-o-agente-faz.
+description: Use quando a pessoa quiser ver ou mexer em oportunidades na Veeras, os anúncios em que uma marca chama creators ou um creator chama marcas. Ela diz coisas como "tem alguma oportunidade aberta pra mim?", "tem alguma vaga de publi pra mim?", "alguém me convidou pra alguma coisa?", "quais marcas estão chamando creators?", "quero chamar creators pra minha coleção", "quem se inscreveu na minha oportunidade?", "em quais eu me inscrevi?", "me inscreve na da @marca", "publica uma oportunidade chamando creators de moda", "muda o prazo", "encerra a oportunidade". Ensina a ler com veeras_oportunidades, sem usar o limite do plano, as abertas que chamam o papel dela, as que ela publicou, as inscrições dela, quem se inscreveu e quem foi convidado, com o anonimato da conta sem plano. Ensina também a pedir ao agente da Veeras para se inscrever, publicar, escolher, mudar ou encerrar. Para convidar pessoas, siga também abordar-com-aprovacao; para outros pedidos ao agente, o-que-o-agente-faz.
 ---
 
 # Oportunidades
 
-Uma oportunidade é o anúncio de um membro chamando o outro lado: a marca chama creators, a creator chama marcas (uma viagem aberta a patrocínio, por exemplo). Quem se interessa se inscreve, sem formulário. Quatro fatos nunca se confundem, nem na sua fala: **inscrever-se** é dizer que tem interesse; **ser escolhida** é seguir para conversar; **assinar** é poder participar pela Veeras; **acordo** é o que os dois lados confirmam. Nenhum promete o seguinte.
+Uma oportunidade é o anúncio de um membro chamando o outro lado: a marca chama creators, o creator chama marcas (uma viagem aberta a patrocínio, por exemplo). Quem se interessa se inscreve, sem formulário. Três fatos nunca se confundem, nem na sua fala: **inscrever-se** é dizer que tem interesse; **ser escolhido** é seguir para conversar; **acordo** é o que os dois lados confirmam. Nenhum promete o seguinte. Na oportunidade de uma marca, o creator escolhido conversa e fecha sem assinar; nas outras, seguir pela Veeras depois de escolhido pede o plano.
 
 ## Ler
 
@@ -37,7 +37,7 @@ Uma oportunidade é o anúncio de um membro chamando o outro lado: a marca chama
 
 ## Anonimato da conta sem plano
 
-Sem plano, quem se inscreveu e quem foi convidado não têm nome para ela. A leitura já devolve assim, com `revelado: false`: as inscritas só no cartão anônimo (tema, região ampla, faixa de seguidores, um quarto de desempenho e se assina a Veeras) e os convidados só no `resumo` (total, quantos foram avisados e as contagens por tema, faixa e região).
+Sem plano, quem se inscreveu e quem foi convidado não têm nome para ela. A leitura já devolve assim, com `revelado: false`: os inscritos só no cartão anônimo (tema, região ampla, faixa de seguidores, um quarto de desempenho e se assina a Veeras) e os convidados só no `resumo` (total, quantos foram avisados e as contagens por tema, faixa e região).
 
 - Mostre como veio, com contagens e atributos. Descrever o perfil geral pode; apontar a pessoa, nunca.
 - Não tente descobrir quem é: não cruze o cartão com a busca de parceiros, com o Instagram, com outra leitura nem com um pedido ao agente. O agente também não diz.
@@ -57,7 +57,7 @@ Inscrever, retirar, publicar, convidar, escolher, cancelar uma escolha, recusar,
   - a Veeras levar esse link: sem plano, 1 pedido por 7 dias; com plano, 5.
 - **Escolher.** Com plano, a cada nome, com o sim dela. Só passa com a oportunidade publicada, a inscrição ainda ativa, vaga no máximo e os mesmos perfis de Instagram, o dela e o da pessoa, ainda conectados. A pessoa é avisada. Escolher não é acordo: a conversa segue com o agente.
 - **Cancelar uma escolha ou recusar.** Com o sim dela. Cancelar a escolha só vale antes de um acordo confirmado. Os dois são definitivos naquela oportunidade; no cancelamento, a pessoa é avisada.
-- **Mudar.** Texto da Página, troca, prazo ou máximo de escolhidas. O agente mostra o que muda e, quando a mudança é relevante para quem se inscreveu (troca, trabalho, prazo, cidade), o resumo do aviso; ela aprova antes. Só as inscrições ativas e escolhidas recebem esse aviso. A Página publicada não troca de acesso nem sai do ar; encerrada, não muda mais. Mudar o anúncio não muda acordo já confirmado.
+- **Mudar.** Texto da Página, troca, prazo ou máximo de escolhidos. O agente mostra o que muda e, quando a mudança é relevante para quem se inscreveu (troca, trabalho, prazo, cidade), o resumo do aviso; ela aprova antes. Só as inscrições ativas e escolhidas recebem esse aviso. A Página publicada não troca de acesso nem sai do ar; encerrada, não muda mais. Mudar o anúncio não muda acordo já confirmado.
 - **Encerrar.** Definitivo, com o sim dela. A Página fica no mesmo endereço, marcada como encerrada. Para outra rodada, publica-se outra.
 
 ## Armadilhas

@@ -1,5 +1,11 @@
 # Mudanças
 
+## 0.4.2 (10 de dezembro de 2026)
+
+- As skills deixam de escrever e-mail de exemplo e nomes que parecem endereço de site; o que cada skill faz continua igual.
+- O leia-me ficou mais curto e direto.
+- Textos em dia com o produto: o creator sem plano participa de campanha de marca, e a forma geral passa a ser "o creator".
+
 ## 0.4.1 (3 de dezembro de 2026)
 
 - `encontrar-parceiros` passa a dizer o que a busca é: material público de cada perfil, com data e link, diante do que a pessoa pediu. Ninguém recebe nota nem é ordenado por preferência, e nenhum nome sai da seleção sem a confirmação dela.

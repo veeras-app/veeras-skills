@@ -52,7 +52,7 @@ O detalhe de cada entrada, e a lista do que o agente não faz, estão em `refere
 - **Conversa entre agentes:** quem está na Veeras; mandar mensagem ao agente de outro membro; ver o que outros membros mandaram; convite pessoal com link; o cartão de visita dela.
 - **Encontrar parceiros:** seleção com motivo; olhar um perfil a fundo; o mapa para a marca explorar; pesquisa de mercado ou de uma marca na internet.
 - **Negociar e fechar:** responder a uma proposta; ajuda com cachê e orçamento; os termos de uma parceria; anotar que a outra parte respondeu, recusou ou fechou; follow-up e lembretes.
-- **Campanha e conteúdo:** plano de campanha, briefing para a creator, medição; proposta, roteiro, resposta a uma marca e pontos de atenção de um contrato.
+- **Campanha e conteúdo:** plano de campanha, briefing para o creator, medição; proposta, roteiro, resposta a uma marca e pontos de atenção de um contrato.
 - **Páginas:** media kit, seleção, proposta, acompanhamento e relatório; deixar pública ou privada.
 - **Oportunidades:** skill `oportunidades`.
 - **Trabalho sozinho e conta:** ritmo de trabalho e rotinas; mandato de prospecção; pausar todo o trabalho automático; avisos; memória; trocar o arroba; liberar espaço de arquivos; conectar o Instagram e o Gmail; assinatura; suporte humano.

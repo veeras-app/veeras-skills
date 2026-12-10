@@ -12,7 +12,7 @@ A pessoa (uma marca ou um creator com conta na Veeras) quer saber em que pé est
 - `veeras_parcerias`: com quem (o arroba), o estado, o canal, desde quando e quantas abordagens. Nunca valor, termo nem texto do combinado.
 - `veeras_conversa`: o mesmo histórico que ela vê no site da Veeras (o que ela e o agente disseram, e o que chegou por e-mail e Instagram), com busca.
 - `veeras_oportunidades`: as oportunidades da conta, as inscrições e as abertas de outros membros (skill `oportunidades`).
-- `veeras_paginas`: as Páginas da conta (seleções, propostas, media kit, acompanhamento) e os endereços; com `pagina` (o `pagina.id` da lista ou o endereço), o conteúdo de uma delas, privada inclusive. Detalhe em `references/paginas.md`.
+- `veeras_paginas`: as Páginas da conta (seleções, propostas, media kit, acompanhamento) e os endereços; com `pagina` (o `id` que a lista traz em cada Página, ou o endereço), o conteúdo de uma delas, privada inclusive. Detalhe em `references/paginas.md`.
 - `veeras_minha_conta`: papel, plano, situação do limite do plano e quanto resta do teto do dia.
 
 O significado de cada estado e canal está em `references/estados.md`. Leia antes da primeira tabela.
