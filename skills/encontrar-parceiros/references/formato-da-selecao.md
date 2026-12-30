@@ -36,7 +36,7 @@ No exemplo, embaixo de @exemplo:
 
 - **Fora do pedido, a confirmar:** cada nome que a evidência põe fora de uma restrição dela, com a restrição, a prova e a data (`restricoes-do-pedido.md`), e uma pergunta só para a lista: "Confirma que estes ficam fora, ou quer trazer algum de volta?" Até ela responder, nenhum deles está removido e a seleção não é final.
 - **Em investigação:** quem ainda não tem prova para um lado nem para o outro, com a lacuna.
-- **Fato e opinião:** "A organização é minha leitura do material diante do seu pedido; os fatos vêm do grafo da Veeras, com a data e o link de cada um. Ninguém recebeu nota, e quem fica e quem sai é decisão sua." Do parecer do grafo, mostre só as condições: qual requisito dela cada nome atende, contraria ou não tem dado; nunca os pontos nem o número.
+- **Fato e opinião:** "A organização é minha leitura do material diante do seu pedido; os fatos vêm do grafo da Veeras, com a data e o link de cada um. Ninguém recebeu nota, e quem fica e quem sai é decisão sua." Das condições da busca, mostre qual requisito dela cada nome atende, contraria ou não tem dado.
 - **Próximo passo:** abordar quem ela escolheu pelo agente da Veeras, com o sim dela (skill `abordar-com-aprovacao`); estudar um perfil novo, se ela quiser (pago); ou refinar com o agente, que conhece a memória da conta.
 
 Se ela pedir planilha ou arquivo, as colunas são as mesmas. Nenhuma coluna de contato.

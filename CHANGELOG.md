@@ -1,5 +1,9 @@
 # Mudanças
 
+## 0.4.3 (30 de dezembro de 2026)
+
+- A busca de parceiros deixou de devolver número: cada perfil vem com a evidência do material público e com quais condições do pedido ele atende. A skill `encontrar-parceiros` acompanha.
+
 ## 0.4.2 (10 de dezembro de 2026)
 
 - As skills deixam de escrever e-mail de exemplo e nomes que parecem endereço de site; o que cada skill faz continua igual.

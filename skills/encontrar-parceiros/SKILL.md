@@ -67,7 +67,7 @@ Detalhe de cada uma, com o recorte que responde e quando a prova põe um nome fo
 As ferramentas dizem o que cada campo é. Aqui fica o que elas não dizem: como ler e como agir.
 
 - **Célula:** confiança baixa, confiança ausente, data antiga ou prova só `inferido` é dúvida. `sem_dado` é lacuna, com o custo de preencher. Chave sem valor num perfil é lacuna, não um "não". `na_rede` é canal, não qualidade.
-- **Ordem e `parecer` da busca:** dizem quanto o perfil atende aos critérios que ela escreveu na busca, na régua do grafo, nunca uma nota da pessoa. Não mostre o número nem os pontos, e não use a ordem da busca na entrega; as condições do `parecer` servem para ver qual requisito dela cada nome atende, contraria ou ainda não tem dado.
+- **Ordem e condições da busca:** as linhas vêm na ordem em que atendem aos critérios que ela escreveu, sem número; essa ordem não vai para a entrega. As condições de cada linha dizem qual requisito dela o nome atende, contraria ou ainda não tem dado.
 - **`proximos_passos`:** são chamadas prontas, não roteiro. Siga as que servem ao passo do processo em que você está; o resto, ignore.
 - **Recusa:** aja pelo `tipo`. `entrada`: corrija pelo `exemplo` ou pelos `valores_aceitos` e chame de novo. `estado`: o grafo mudou ou não tem o que se pediu; faça o que `o_que_fazer` diz. `limite`: espere o tempo dito; `limite_do_grafo` é o ritmo normal do grafo, não erro, e não vale contar a ela como falha. `plano`: só ela resolve; diga com as palavras de `o_que_fazer`. `falha`: tente depois, uma vez.
 - **Resposta parcial:** com `continuar`, ainda falta parte; nunca a apresente como inteira.
